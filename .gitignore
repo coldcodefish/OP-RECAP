@@ -12,6 +12,7 @@ venv/
 /private_data/
 *.log
 
+.vscode/
 
 /my_data/
 /future_data/
