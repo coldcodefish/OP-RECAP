@@ -34,4 +34,4 @@ python -m oprecap init --out my_data
 
 ## 仓库与引用
 
-代码仓库：https://github.com/coldcodefish/OP-RECAP。作者引用信息见 `CITATION.cff`；软件以 MIT 许可发布，归档 DOI 将在 v1.1.1 发布后补充到 `CITATION.cff`。
+代码仓库：https://github.com/coldcodefish/OP-RECAP。 作者引用信息见 `CITATION.cff`；软件以 MIT 许可发布，归档 DOI 将在 v1.1.1 发布后补充到 `CITATION.cff`。
