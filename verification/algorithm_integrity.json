@@ -1,0 +1,32 @@
+[
+  {
+    "file": "src/oprecap/phosphorus.py",
+    "sha256": "7f3fd12afcb981cfc5dd50340411c98a43e7dfdc850005d8fc8df0d7d4cbaf8f",
+    "identical_to_v1.1.0": true
+  },
+  {
+    "file": "src/oprecap/treatment.py",
+    "sha256": "e780a338197fba7c2c2db11d08fa52fd17cd9d6a1f0967a8a937613e5deb2b3c",
+    "identical_to_v1.1.0": true
+  },
+  {
+    "file": "src/oprecap/screening.py",
+    "sha256": "58301ce0b28a83cede35ec2341ead17aebf5ca745333700a4dacd01e4c048e7a",
+    "identical_to_v1.1.0": true
+  },
+  {
+    "file": "src/oprecap/model.py",
+    "sha256": "b2fbbde5cd4a2bdf4af70a86f112fc4084b174a3192f8c1743097c9dc1285cbc",
+    "identical_to_v1.1.0": true
+  },
+  {
+    "file": "src/oprecap/prediction.py",
+    "sha256": "31f7f79c98c41204cd7afde48d86e1c670434e18bb80f50c74611fd235669525",
+    "identical_to_v1.1.0": true
+  },
+  {
+    "file": "src/oprecap/validation.py",
+    "sha256": "1e2426e5819d2438d9238fe7250d3bbaba751be6bec1e4aea473dfa69c60bde2",
+    "identical_to_v1.1.0": true
+  }
+]

@@ -1,0 +1,11 @@
+Completed phosphorus: results/demo/phosphorus
+Completed coverage: results/demo/coverage
+Completed treatment: results/demo/treatment
+Completed enumerate: results/demo/enumeration
+Completed screen: results/demo/screening
+Completed fit-panel: results/demo/fitted_panel
+Completed rank: results/demo/future_ranking
+Completed compare-models: results/demo/information_comparison
+Completed fit-model: results/demo/fitted_response_model
+Completed predict: results/demo/future_prediction
+Completed demo: results/demo

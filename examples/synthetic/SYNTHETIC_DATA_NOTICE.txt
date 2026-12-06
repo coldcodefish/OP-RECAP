@@ -1,0 +1,5 @@
+All observations and chemical labels in this example are SYNTHETIC.
+They were invented to exercise the software and are not manuscript evidence.
+They do not estimate field performance, toxicity, bioavailability or phosphorus removal.
+Generator: oprecap.examples.write_synthetic_example, seed=31415.
+This toolkit contains no manuscript or third-party observation archive.

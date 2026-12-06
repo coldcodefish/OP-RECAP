@@ -1,0 +1,266 @@
+{
+  "version": "1.1.1",
+  "scope": "standalone reusable evaluation toolkit",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 19,
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+    },
+    {
+      "path": ".github/workflows/tests.yml",
+      "bytes": 538,
+      "sha256": "a2c338939b0905582a245ece95ee385741891724572f3784a34cebf188738555"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 168,
+      "sha256": "b0f8865e85dfea3306923e68cb4e4a1c7d9505fa3f20fafed302075d88ea2ffe"
+    },
+    {
+      "path": "AUTHORS.md",
+      "bytes": 874,
+      "sha256": "7c83262a08bc620cde100e95beacb1a332668cdf24341466c20a7b3092bfde25"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 848,
+      "sha256": "8f3f74447ce42ba0ca05af34f5c8ce3003a4fcdc418bdb94a1964c0a3fe4cbbe"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 793,
+      "sha256": "3660e72ffa083c400598cee5f018f607be77f222f68e47a1760ea8ac286bea43"
+    },
+    {
+      "path": "DATA_LICENSE.md",
+      "bytes": 1022,
+      "sha256": "e4c731525ddf1281dc44ffddbd8d4f5b506f9f5d3f8faa24c0d1c623e072d5b8"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1079,
+      "sha256": "409796ec10f46e483e17b85e9d474cbdcee9d7aa7882386d342bcc247df88d37"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7285,
+      "sha256": "1c5799ce97dc7fbd1b9d88b36a24bb769b845af73c5126d07baa51634d2e2666"
+    },
+    {
+      "path": "README_zh.md",
+      "bytes": 2790,
+      "sha256": "765d7b37004180197754684a75401ee61b9ba68c77bb921c77a610e10031ac01"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 1424,
+      "sha256": "92d9c8a87c740c8bb685712f46f5982a2d7beaebca5bb2c91a6a3ae11baeb051"
+    },
+    {
+      "path": "docs/INPUT_OUTPUT.md",
+      "bytes": 3639,
+      "sha256": "61f8c03135b11491a4bcdc36d8aa0db67bc955f7e3de5bd32991e400bd0c2156"
+    },
+    {
+      "path": "docs/METHODS.md",
+      "bytes": 4229,
+      "sha256": "a28b38e802da65ac35f07fb4cbd0f06f37fdc3ef97a0c486248a7873c2a7e616"
+    },
+    {
+      "path": "docs/MODEL_API.md",
+      "bytes": 2949,
+      "sha256": "010cf38b92ffea358744a20e5219882c0d4b0d49216043f4881865d6dc2e456a"
+    },
+    {
+      "path": "examples/synthetic/SYNTHETIC_DATA_NOTICE.txt",
+      "bytes": 371,
+      "sha256": "e0e1b38e5954fa4de1d831b76078ac1197e5230826a4ef907cce7dba02dffb96"
+    },
+    {
+      "path": "examples/synthetic/chemistry.csv",
+      "bytes": 13348,
+      "sha256": "f8dd40a6a4822f5e8e2300db51cf9b0a88da469bb64163fca5a828e4626dc1c3"
+    },
+    {
+      "path": "examples/synthetic/compounds.csv",
+      "bytes": 147,
+      "sha256": "58b8359c0f3db09042a8c11cf6d6e2cdb83419ce9cf41f8b4ea5205b33239671"
+    },
+    {
+      "path": "examples/synthetic/future_chemistry.csv",
+      "bytes": 3453,
+      "sha256": "6cb6783c2524e653e9072e3e643d3c346d575e045f7ec926533e2df17586062b"
+    },
+    {
+      "path": "examples/synthetic/future_samples.csv",
+      "bytes": 535,
+      "sha256": "2181a5a2375bb36367804c293aeef6f0c848ac207aa97ffbb0e30c29672de58e"
+    },
+    {
+      "path": "examples/synthetic/pairs.csv",
+      "bytes": 223,
+      "sha256": "4c82697cdd8c02fbbd916a922a1cd48d2f4b6b0f5609ddddd279378488bf3c15"
+    },
+    {
+      "path": "examples/synthetic/samples.csv",
+      "bytes": 3372,
+      "sha256": "a312de2653a441234d6f37a982c4e08ebb26f1ef22288bdc56c1a1a1fb70e6b0"
+    },
+    {
+      "path": "examples/synthetic/treatment_chemistry.csv",
+      "bytes": 636,
+      "sha256": "a78fed7907824540bacff439f6df2802317e5bb60eed20b109a310cb159ab31a"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 711,
+      "sha256": "deaaa5412f2e5a4be9959c36f23a68a668ea44a5aaf1e22a552254d21fdca3f8"
+    },
+    {
+      "path": "requirements-tested-py313.txt",
+      "bytes": 155,
+      "sha256": "dc0a115c840d58f361398c9d647a103ca5c93ae3b97237c56d501a3085840383"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 66,
+      "sha256": "dbe81570d42802fc96af589e09abfbd50552e5db06cfd0556845d6e6bc3bb692"
+    },
+    {
+      "path": "run_oprecap.py",
+      "bytes": 285,
+      "sha256": "37dc2e2169bc3a7f8bb51ff3e446a798859259295a094b969b604ae5c29eae8b"
+    },
+    {
+      "path": "src/oprecap/__init__.py",
+      "bytes": 101,
+      "sha256": "5fde19cfe29d12a3657838eb6657057515f5052a71d87e216300914422a276f0"
+    },
+    {
+      "path": "src/oprecap/__main__.py",
+      "bytes": 80,
+      "sha256": "6a170fc866c867a1e5812daad308396f0940a23f2ecf55e56be39d5d67d23f10"
+    },
+    {
+      "path": "src/oprecap/cli.py",
+      "bytes": 23088,
+      "sha256": "436dbbb3bc41059d454c03926b20c6a30ec41bea1a43aa5023a0d24bf4d202ea"
+    },
+    {
+      "path": "src/oprecap/examples.py",
+      "bytes": 6084,
+      "sha256": "2f80980bbc05036c0feeea201c0070257eba6f9c914ca01dadf3ba306a945074"
+    },
+    {
+      "path": "src/oprecap/model.py",
+      "bytes": 13461,
+      "sha256": "b2fbbde5cd4a2bdf4af70a86f112fc4084b174a3192f8c1743097c9dc1285cbc"
+    },
+    {
+      "path": "src/oprecap/phosphorus.py",
+      "bytes": 10983,
+      "sha256": "7f3fd12afcb981cfc5dd50340411c98a43e7dfdc850005d8fc8df0d7d4cbaf8f"
+    },
+    {
+      "path": "src/oprecap/prediction.py",
+      "bytes": 14074,
+      "sha256": "31f7f79c98c41204cd7afde48d86e1c670434e18bb80f50c74611fd235669525"
+    },
+    {
+      "path": "src/oprecap/screening.py",
+      "bytes": 26101,
+      "sha256": "58301ce0b28a83cede35ec2341ead17aebf5ca745333700a4dacd01e4c048e7a"
+    },
+    {
+      "path": "src/oprecap/treatment.py",
+      "bytes": 8615,
+      "sha256": "e780a338197fba7c2c2db11d08fa52fd17cd9d6a1f0967a8a937613e5deb2b3c"
+    },
+    {
+      "path": "src/oprecap/validation.py",
+      "bytes": 6627,
+      "sha256": "1e2426e5819d2438d9238fe7250d3bbaba751be6bec1e4aea473dfa69c60bde2"
+    },
+    {
+      "path": "templates/README.txt",
+      "bytes": 819,
+      "sha256": "e28ac366ff532aaa9abaa49581d863023f9f4c779b735efea61cfb1dfc58b337"
+    },
+    {
+      "path": "templates/chemistry.csv",
+      "bytes": 63,
+      "sha256": "5b202784176d3fe31211581f9155ac33827a21428d39e46e1ca1769fbbf1aca0"
+    },
+    {
+      "path": "templates/compounds.csv",
+      "bytes": 36,
+      "sha256": "a44a123c0e1630983de9e93af9e3da5930b828ce2602fbe7d43e46ddca661e7b"
+    },
+    {
+      "path": "templates/pairs.csv",
+      "bytes": 52,
+      "sha256": "273a66619f5488ad0ea48487c3d0fc5480959bb7fbccf62a6d4a6d6a89728190"
+    },
+    {
+      "path": "templates/samples.csv",
+      "bytes": 50,
+      "sha256": "1f30eec8dec02ce5395d5944c6565638983e054115e0aad3958e35a78a160c07"
+    },
+    {
+      "path": "tests/test_accounting.py",
+      "bytes": 8299,
+      "sha256": "398c4ffd55bd559411edb8b52bb5b56215f74834ec800d25a297aed9c8ed9b9f"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "bytes": 10423,
+      "sha256": "5a30056da82b132ecb6e8f3d3607d6718f3ee401fdd0237107a4a668f78329cc"
+    },
+    {
+      "path": "tests/test_model.py",
+      "bytes": 8718,
+      "sha256": "0e2157a88cf4e02f7b6a73063e95d8fd4a831b12c35001f0016affb1c55ac198"
+    },
+    {
+      "path": "tests/test_model_cli.py",
+      "bytes": 7429,
+      "sha256": "e32a7ae28d4a1246ebd8831114f9ab16b8f50399bbac16dc9c84b44b3b1d7704"
+    },
+    {
+      "path": "tests/test_prediction.py",
+      "bytes": 5814,
+      "sha256": "0097b914258b03215cd494821eda6da5af48281f21eb986ed11a623ba89c8d14"
+    },
+    {
+      "path": "tests/test_screening.py",
+      "bytes": 11040,
+      "sha256": "19dc8560e35a6412359eb9adca8afc887ed403f9b88acb5ecc121efec13af2c7"
+    },
+    {
+      "path": "tests/test_transform_options.py",
+      "bytes": 2988,
+      "sha256": "0302719f7d0cdecc112d37b6be545bace6c9821be53f1c42eda1851ff6d58f1e"
+    },
+    {
+      "path": "verification/algorithm_integrity.json",
+      "bytes": 980,
+      "sha256": "ac776a6a1a54260845ac2d276b415d198dd3353cad253d26e8cb5797c0d5110d"
+    },
+    {
+      "path": "verification/demo.txt",
+      "bytes": 507,
+      "sha256": "830d6c3964c344a36939abf15dc1b2363818c533c4a905390d5909900a907d7d"
+    },
+    {
+      "path": "verification/demo_summary.json",
+      "bytes": 740,
+      "sha256": "12b69d4a4a8603fd64349a920f354c6ff20965917b765a6cf8676934b06a0f67"
+    },
+    {
+      "path": "verification/tests.txt",
+      "bytes": 8254,
+      "sha256": "a20ebebcd0fd645afa20efb959be22f825c4a3c1a3ed0773ed47f4341ff6a4f6"
+    }
+  ]
+}
