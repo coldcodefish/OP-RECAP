@@ -8,7 +8,7 @@ version = "1.1.1"
 description = "Molecular phosphorus accounting, treatment omission analysis and effect-oriented water screening"
 readme = "README.md"
 requires-python = ">=3.10"
-authors = [{name = "Linlin Liu"}, {name = "Zhipu Wang"}, {name = "Lin Dong"}]
+authors = [{name = "Linlin Liu"}, {name = "Zhipu Wang"}, {name = "Lin Dong"}, {name = "Tao Pang"}]
 license = {file = "LICENSE"}
 keywords = ["water quality", "phosphorus", "organophosphorus", "screening", "biological response"]
 dependencies = [
@@ -24,3 +24,7 @@ oprecap = "oprecap.cli:main"
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[project.urls]
+Homepage = "https://github.com/coldcodefish/OP-RECAP"
+Repository = "https://github.com/coldcodefish/OP-RECAP"
+Issues = "https://github.com/coldcodefish/OP-RECAP/issues"

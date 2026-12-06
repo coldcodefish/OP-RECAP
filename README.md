@@ -78,6 +78,10 @@ All commands accept `--help`; `--nd-policy` must match the fitted model when pre
 - Screening ranks candidates for follow-up bioassays; it does not diagnose ecological damage, assign regulatory status or establish causation.
 - This release is the reusable evaluation software, not a replication of every manuscript analysis. Study-specific reproduction code and data are retained separately.
 
+## Repository and contact
+
+Repository: https://github.com/coldcodefish/OP-RECAP. Please open an issue for questions and bug reports.
+
 ## Testing and citation
 
 ```bash

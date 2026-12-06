@@ -1,19 +1,55 @@
+# Python
 __pycache__/
 *.py[cod]
 *.egg-info/
 .venv/
 venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 构建与生成产物
 /build/
 /dist/
-.pytest_cache/
-.DS_Store
 /results/
 /outputs/
+
+# 本地与私有数据
 /private_data/
-*.log
-
-.vscode/
-
 /my_data/
 /future_data/
 /local_data/
+
+# 模型与数组文件（可能含样本信息）
+*.pkl
+*.joblib
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.onnx
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 密钥与环境变量
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 临时输出
+*.log
+*.tmp
+
+# 改动刷新
+/refresh_manifest.py

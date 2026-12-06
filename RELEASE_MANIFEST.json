@@ -14,13 +14,13 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 168,
-      "sha256": "b0f8865e85dfea3306923e68cb4e4a1c7d9505fa3f20fafed302075d88ea2ffe"
+      "bytes": 575,
+      "sha256": "58bf2c3e5c103e68224c9a78eaf3ca5b67c34349ffabcbfde036692243572201"
     },
     {
       "path": "AUTHORS.md",
-      "bytes": 874,
-      "sha256": "7c83262a08bc620cde100e95beacb1a332668cdf24341466c20a7b3092bfde25"
+      "bytes": 936,
+      "sha256": "a93d1872b7c7e9ad39d1ca4fb1454cb5a004ec574d02ac4e655de62cc7044539"
     },
     {
       "path": "CHANGELOG.md",
@@ -29,8 +29,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 793,
-      "sha256": "3660e72ffa083c400598cee5f018f607be77f222f68e47a1760ea8ac286bea43"
+      "bytes": 955,
+      "sha256": "b53dd7cb3695d428b66a1b93c024d30e28b574bf36c865451601cb9f5e7f4868"
     },
     {
       "path": "DATA_LICENSE.md",
@@ -39,18 +39,18 @@
     },
     {
       "path": "LICENSE",
-      "bytes": 1079,
-      "sha256": "409796ec10f46e483e17b85e9d474cbdcee9d7aa7882386d342bcc247df88d37"
+      "bytes": 1078,
+      "sha256": "86527129e6b514d2435b32578e91265b9f1259dc301c1f6ee853e305e7849ec9"
     },
     {
       "path": "README.md",
-      "bytes": 7285,
-      "sha256": "1c5799ce97dc7fbd1b9d88b36a24bb769b845af73c5126d07baa51634d2e2666"
+      "bytes": 7419,
+      "sha256": "ab91091936751721d8fa3da7fe1cd0af4ed9a6098fd888a01f8e9ec47d1ecf9c"
     },
     {
       "path": "README_zh.md",
-      "bytes": 2790,
-      "sha256": "765d7b37004180197754684a75401ee61b9ba68c77bb921c77a610e10031ac01"
+      "bytes": 2687,
+      "sha256": "51a6ade6ab23fbcd2fe96704c175fe703896dbc70df6fcdca83d487978f0a25b"
     },
     {
       "path": "VALIDATION.md",
@@ -114,8 +114,8 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 711,
-      "sha256": "deaaa5412f2e5a4be9959c36f23a68a668ea44a5aaf1e22a552254d21fdca3f8"
+      "bytes": 916,
+      "sha256": "a14b500c3fee06cae62050cc33239770bb3fa0f186c6a42c8cd868e4047bd83d"
     },
     {
       "path": "requirements-tested-py313.txt",

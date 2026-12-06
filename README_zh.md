@@ -32,6 +32,6 @@ python -m oprecap init --out my_data
 
 不提供适用于全球所有水体的预训练生态损害模型。仅有化学监测数据时可以进行磷核算、清单覆盖和处理偏差评价，不能直接预测未经校准的生态损害。跨区域外推前，应独立验证目标水体和生物终点的预测能力。
 
-## 公开发布
+## 仓库与引用
 
-保留 `src/`、`tests/`、`templates/`、`examples/`、`.github/` 与仓库根目录文件。本文历史分析和第三方原始数据另行存档，不属于这一通用工具包。作者引用信息见 `CITATION.cff`；实际仓库链接、DOI 及许可确认应在正式发布时补充。
+代码仓库：https://github.com/coldcodefish/OP-RECAP。作者引用信息见 `CITATION.cff`；软件以 MIT 许可发布，归档 DOI 将在 v1.1.1 发布后补充到 `CITATION.cff`。

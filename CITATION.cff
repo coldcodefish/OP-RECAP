@@ -1,7 +1,11 @@
 cff-version: 1.2.0
+
 message: "If you use OP-RECAP, please cite this software and the data sources used in your analysis."
+
 type: software
+
 title: "OP-RECAP: Molecular phosphorus accounting and biological-response-guided water-quality evaluation"
+
 authors:
   - family-names: Liu
     given-names: Linlin
@@ -9,9 +13,19 @@ authors:
     given-names: Zhipu
   - family-names: Dong
     given-names: Lin
+  - family-names: Pang
+    given-names: Tao
+
 version: 1.1.1
+
 license: MIT
+
+repository-code: "https://github.com/coldcodefish/OP-RECAP"
+
+url: "https://github.com/coldcodefish/OP-RECAP"
+
 abstract: "Reusable molecular phosphorus accounting, treatment omission analysis, monitoring panel evaluation and selection, grouped biological-response modelling, and priority ranking of new water samples."
+
 keywords:
   - water quality
   - organophosphorus contaminants
