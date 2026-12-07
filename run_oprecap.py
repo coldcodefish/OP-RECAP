@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Repository-local launcher when an editable install is not desired."""
 from pathlib import Path
 import sys
