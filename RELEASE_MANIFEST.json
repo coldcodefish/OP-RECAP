@@ -30,7 +30,7 @@
     {
       "path": "CITATION.cff",
       "bytes": 955,
-      "sha256": "b53dd7cb3695d428b66a1b93c024d30e28b574bf36c865451601cb9f5e7f4868"
+      "sha256": "b577606a624484f3e3745bc17c4806c8937d298bbd72a34c57b6cd213c1018ec"
     },
     {
       "path": "DATA_LICENSE.md",
@@ -44,13 +44,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 8586,
-      "sha256": "74d342efe452d961410653a2374dc11e61c3636be7dd4d6df5b9813201f7ff60"
+      "bytes": 8593,
+      "sha256": "ec9f6ccf0c97f59f56983b311b22b63c1fb4e87da5d72f40d5d5aabb2209365f"
     },
     {
       "path": "README_zh.md",
-      "bytes": 7749,
-      "sha256": "a3a409f57cd1c279db74f840e60859ef861f08823ab34bc932194841dccff6bb"
+      "bytes": 7756,
+      "sha256": "058a5538145971e89ec6ae07c85f1cf50a6890ba2baa0ab3df9cdbe04069751b"
     },
     {
       "path": "VALIDATION.md",
