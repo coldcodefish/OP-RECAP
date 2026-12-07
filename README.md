@@ -108,4 +108,4 @@ Repository: https://github.com/coldcodefish/OP-RECAP. Please open an issue for q
 python -m unittest discover -s tests -v
 ```
 
-See [validation](VALIDATION.md), [release notes](CHANGELOG.md), [citation metadata](CITATION.cff), [authors](AUTHORS.md), [MIT software license](LICENSE) and [data scope](DATA_LICENSE.md). The v1.1.1 release will be archived and its DOI added to `CITATION.cff`.
+See [validation](VALIDATION.md), [release notes](CHANGELOG.md), [citation metadata](CITATION.cff), [authors](AUTHORS.md), [MIT software license](LICENSE) and [data scope](DATA_LICENSE.md). Archived release: https://doi.org/10.5281/zenodo.24920199.

@@ -108,4 +108,4 @@ python -m oprecap predict --chemistry future_data/chemistry.csv --compounds my_d
 python -m unittest discover -s tests -v
 ```
 
-见[验证说明](VALIDATION.md)、[发布说明](CHANGELOG.md)、[引用元数据](CITATION.cff)、[作者](AUTHORS.md)、[MIT 软件许可](LICENSE) 与[数据范围](DATA_LICENSE.md)。v1.1.1 版本将归档，其 DOI 会在归档后补入 `CITATION.cff`。
+见[验证说明](VALIDATION.md)、[发布说明](CHANGELOG.md)、[引用元数据](CITATION.cff)、[作者](AUTHORS.md)、[MIT 软件许可](LICENSE) 与[数据范围](DATA_LICENSE.md)。v1.1.1 已归档，DOI：https://doi.org/10.5281/zenodo.24920199。

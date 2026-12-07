@@ -19,8 +19,8 @@
     },
     {
       "path": "AUTHORS.md",
-      "bytes": 936,
-      "sha256": "a93d1872b7c7e9ad39d1ca4fb1454cb5a004ec574d02ac4e655de62cc7044539"
+      "bytes": 923,
+      "sha256": "01ea91fad4dbf290431c50835e9677851fdeeb346a08c34455c1e027ddb6085a"
     },
     {
       "path": "CHANGELOG.md",
@@ -29,8 +29,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 955,
-      "sha256": "b577606a624484f3e3745bc17c4806c8937d298bbd72a34c57b6cd213c1018ec"
+      "bytes": 1014,
+      "sha256": "528a5f606f8799bb5e72ce132500a83c4b7e738393c289a23efac056e91f38bf"
     },
     {
       "path": "DATA_LICENSE.md",
@@ -44,13 +44,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 8593,
-      "sha256": "ec9f6ccf0c97f59f56983b311b22b63c1fb4e87da5d72f40d5d5aabb2209365f"
+      "bytes": 8579,
+      "sha256": "8eb667b75176c73213c73f7b3fe9b9d43b06a0765ce53f4f0d4170e22ceea0ba"
     },
     {
       "path": "README_zh.md",
-      "bytes": 7756,
-      "sha256": "058a5538145971e89ec6ae07c85f1cf50a6890ba2baa0ab3df9cdbe04069751b"
+      "bytes": 7751,
+      "sha256": "3f682b1deb90e6017b5f0a45862c1e366cad02f2f3ccd95c1dc1eecfc245db64"
     },
     {
       "path": "VALIDATION.md",
